@@ -2,7 +2,7 @@ Google provides a additional JSON API at a second endpoint (RFC 8484 DoH is at /
 | Attribute | Setting | Required |Example | 
 |-|-|-|-| 
 | method | GET | y | |
-| host | cloudflare-dns.com | y | |
+| host | dns.google | y | |
 | path | /resolve | y | |
 | parameter | *name* | y | example.com | |
 | parameter | *type* | n | A | |
