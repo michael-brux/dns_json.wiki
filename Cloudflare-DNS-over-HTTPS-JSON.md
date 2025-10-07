@@ -12,3 +12,5 @@ Cloudflare Public DNS Resolver 1.1.1.1 supports JSON for dns responses and uses 
 ```sh
 curl --header "accept: application/dns-json" https://1.1.1.1/dns-query?name=example.com
 ```
+### Reference
+[Using JSON @Cloudflare Docs](https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/make-api-requests/dns-json/)
